@@ -37,3 +37,13 @@ flowchart LR
 - **Base de données** : MongoDB (modèle document). Un agrégat est stocké dans un seul document. On le lit et on l'écrit donc en une seule opération atomique, sans jointure.
 - **Une base par service** : `catalogue_db`, `vente_db` et `stats_db`.
 - **Communication** : des événements immuables et versionnés (`v1`), chacun avec un identifiant unique `idEvenement`.
+
+## Étapes
+
+| Étape | Contenu | Dossier |
+|---|---|---|
+| 2 | Services et commandes | [etape2-services](etape2-services) |
+| 3 | Agrégats | [etape3-agregats](etape3-agregats) |
+| 4 | Événements et réplica (Catalogue -> Vente) | [etape4-evenements](etape4-evenements) |
+| 6 | Projection vers Statistiques | [etape6-projection](etape6-projection) |
+| 7 | Stockage Redis | [etape7-redis](etape7-redis) |
