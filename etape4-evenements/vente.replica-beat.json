@@ -1,0 +1,6 @@
+{
+  "idBeat": "BEAT-12",
+  "titre": "Kingston Nights",
+  "prix": { "BASIC": 30, "PREMIUM": 80 },
+  "disponible": true
+}

@@ -1,0 +1,10 @@
+{
+  "evenement": "BeatRetire",
+  "version": "v1",
+  "idEvenement": "EVT-1003",
+  "serviceEmetteur": "catalogue",
+  "serviceRecepteur": "vente",
+  "idBeat": "BEAT-12",
+  "donneeModifiee": "disponible",
+  "nouvelleValeur": false
+}

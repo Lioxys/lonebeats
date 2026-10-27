@@ -1,0 +1,13 @@
+{
+  "evenement": "BeatPublie",
+  "version": "v1",
+  "idEvenement": "EVT-1001",
+  "serviceEmetteur": "catalogue",
+  "serviceRecepteur": "vente",
+  "donneeModifiee": "beat",
+  "nouvelleValeur": {
+    "idBeat": "BEAT-12",
+    "titre": "Kingston Nights",
+    "prix": { "BASIC": 30, "PREMIUM": 80 }
+  }
+}

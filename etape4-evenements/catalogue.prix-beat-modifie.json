@@ -1,0 +1,10 @@
+{
+  "evenement": "PrixBeatModifie",
+  "version": "v1",
+  "idEvenement": "EVT-1002",
+  "serviceEmetteur": "catalogue",
+  "serviceRecepteur": "vente",
+  "idBeat": "BEAT-12",
+  "donneeModifiee": "prix.PREMIUM",
+  "nouvelleValeur": 100
+}
