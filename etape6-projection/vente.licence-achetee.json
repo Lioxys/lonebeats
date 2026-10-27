@@ -1,0 +1,13 @@
+{
+  "evenement": "LicenceAchetee",
+  "version": "v1",
+  "idEvenement": "EVT-2001",
+  "serviceEmetteur": "vente",
+  "serviceRecepteur": "statistiques",
+  "donnees": {
+    "idBeat": "BEAT-12",
+    "titre": "Kingston Nights",
+    "typeLicence": "PREMIUM",
+    "prixPaye": 80
+  }
+}
