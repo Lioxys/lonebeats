@@ -13,6 +13,19 @@ Un **agrégat** regroupe les données qu'un service lit et modifie comme un tout
 - Un **achat** est un agrégat séparé. Son cycle de vie est indépendant : il est créé par l'artiste et ne change plus une fois payé.
 - L'achat **fige le prix payé** (`prixPaye`). Si le producteur change le prix plus tard, les achats déjà faits ne doivent pas changer.
 
+## Réplicats repérés
+
+Certaines données de l'agrégat `Achat` appartiennent en réalité au Catalogue. Le service Vente en garde une copie pour rester autonome : il n'interroge jamais le Catalogue au moment de l'achat.
+
+| Donnée dans Vente | Propriétaire | Pourquoi Vente en a besoin |
+|---|---|---|
+| `beat.idBeat` | Catalogue | identifier le beat acheté |
+| `beat.titre` | Catalogue | afficher l'historique d'achats de l'artiste |
+| `prix.BASIC`, `prix.PREMIUM` | Catalogue | calculer `prixPaye`, car le prix dépend du type de licence |
+| `statut` (devient `disponible`) | Catalogue | refuser l'achat d'un beat retiré |
+
+Ces données forment le **réplica du beat** côté Vente. L'étape 4 définit les événements qui le créent et le tiennent à jour.
+
 ## Requêtes principales (MongoDB)
 
 ```js

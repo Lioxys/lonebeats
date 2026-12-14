@@ -1,0 +1,25 @@
+{
+  "_id": "BEAT-12",
+  "idBeat": "BEAT-12",
+  "titre": "Kingston Nights",
+  "bpm": 92,
+  "style": "reggae",
+  "prix": { "BASIC": 30, "PREMIUM": 100 },
+  "statut": "DISPONIBLE",
+  "version": 2,
+  "datePublication": "2026-10-08T10:00:00Z",
+  "outbox": [
+    {
+      "evenement": "PrixBeatModifie",
+      "version": "v1",
+      "idEvenement": "EVT-1002",
+      "serviceEmetteur": "catalogue",
+      "serviceRecepteur": "vente",
+      "idBeat": "BEAT-12",
+      "versionBeat": 2,
+      "donneeModifiee": "prix.PREMIUM",
+      "nouvelleValeur": 100,
+      "dateEvenement": "2026-10-09T09:00:00Z"
+    }
+  ]
+}

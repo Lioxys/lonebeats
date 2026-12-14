@@ -1,0 +1,10 @@
+{
+  "commande": "AcheterLicence",
+  "emisePar": "artiste",
+  "donnees": {
+    "idCommande": "CMD-ART7-001",
+    "idArtiste": "ART-7",
+    "idBeat": "BEAT-12",
+    "typeLicence": "PREMIUM"
+  }
+}

@@ -4,7 +4,10 @@
   "idEvenement": "EVT-2001",
   "serviceEmetteur": "vente",
   "serviceRecepteur": "statistiques",
-  "donnees": {
+  "idBeat": "BEAT-12",
+  "donneeModifiee": "achat",
+  "nouvelleValeur": {
+    "idAchat": "ACH-301",
     "idBeat": "BEAT-12",
     "titre": "Kingston Nights",
     "typeLicence": "PREMIUM",

@@ -1,0 +1,8 @@
+{
+  "_id": "BEAT-12",
+  "idBeat": "BEAT-12",
+  "titre": "Kingston Nights",
+  "nombreVentes": 2,
+  "chiffreAffaires": 130,
+  "evenementsTraites": ["EVT-2001", "EVT-2002"]
+}

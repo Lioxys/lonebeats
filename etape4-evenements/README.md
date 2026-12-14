@@ -14,6 +14,6 @@ Le service **Vente** ne lit jamais la base du **Catalogue**. Il garde chez lui u
 
 ## Événements
 
-- [catalogue.beat-publie.json](catalogue.beat-publie.json) — crée le réplica
-- [catalogue.prix-beat-modifie.json](catalogue.prix-beat-modifie.json) — met à jour le réplica
-- [catalogue.beat-retire.json](catalogue.beat-retire.json) — met à jour le réplica
+- [catalogue.beat-publie.json](catalogue.beat-publie.json) : crée le réplica
+- [catalogue.prix-beat-modifie.json](catalogue.prix-beat-modifie.json) : met à jour le réplica
+- [catalogue.beat-retire.json](catalogue.beat-retire.json) : met à jour le réplica

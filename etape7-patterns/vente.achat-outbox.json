@@ -1,0 +1,30 @@
+{
+  "_id": "ACH-301",
+  "idAchat": "ACH-301",
+  "idCommande": "CMD-ART7-001",
+  "idArtiste": "ART-7",
+  "beat": { "idBeat": "BEAT-12", "titre": "Kingston Nights" },
+  "typeLicence": "PREMIUM",
+  "prixPaye": 100,
+  "statut": "PAYE",
+  "dateAchat": "2026-10-09T11:30:00Z",
+  "outbox": [
+    {
+      "evenement": "LicenceAchetee",
+      "version": "v1",
+      "idEvenement": "EVT-2001",
+      "serviceEmetteur": "vente",
+      "serviceRecepteur": "statistiques",
+      "idBeat": "BEAT-12",
+      "donneeModifiee": "achat",
+      "nouvelleValeur": {
+        "idAchat": "ACH-301",
+        "idBeat": "BEAT-12",
+        "titre": "Kingston Nights",
+        "typeLicence": "PREMIUM",
+        "prixPaye": 100
+      },
+      "dateEvenement": "2026-10-09T11:30:00Z"
+    }
+  ]
+}
